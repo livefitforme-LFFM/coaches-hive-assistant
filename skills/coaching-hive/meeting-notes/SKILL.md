@@ -2,7 +2,7 @@
 name: meeting-notes
 description: Use after a call when the coach pastes a transcript, voice note or rough notes. Produces a summary, decisions, action items with owners, and a drafted follow-up message.
 version: 1.0.0
-author: Coaching Hive
+author: Coach Liam
 license: MIT
 metadata:
   hermes:
