@@ -2,7 +2,7 @@
 name: calendar-prep
 description: Use before any call on the coach's calendar, or when asked to prep for a call. Builds a short prep note with who, why, history and the goal of the call.
 version: 1.0.0
-author: Coaching Hive
+author: Coach Liam
 license: MIT
 metadata:
   hermes:
