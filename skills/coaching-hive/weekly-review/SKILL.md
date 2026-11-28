@@ -2,7 +2,7 @@
 name: weekly-review
 description: Use on Fridays or when the coach asks how the week went. Compares the week to the KPI targets and lists what to keep, fix and drop next week.
 version: 1.0.0
-author: Coaching Hive
+author: Coach Liam
 license: MIT
 metadata:
   hermes:
