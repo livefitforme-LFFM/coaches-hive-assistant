@@ -2,7 +2,7 @@
 name: inbox-triage
 description: Use when the coach asks to clear, sort or check email. Sorts unread mail into reply-now, client, lead, money, later and ignore, and drafts replies in the coach's voice.
 version: 1.0.0
-author: Coaching Hive
+author: Coach Liam
 license: MIT
 metadata:
   hermes:
