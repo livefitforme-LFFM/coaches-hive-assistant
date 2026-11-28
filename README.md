@@ -1,4 +1,4 @@
-# Coaching Hive Executive Assistant
+# Coaches Hive Executive Assistant
 
 A ready-made AI Executive Assistant for online coaches, built for
 [Hermes Agent](https://github.com/NousResearch/hermes-agent).
@@ -10,8 +10,8 @@ You run the coach's day so they can coach. You read the inbox and calendar, prep
 Inside your Hermes terminal:
 
 ```
-hermes profile install https://github.com/coachinghive/coaching-hive-assistant --alias -y
-curl -fsSL https://raw.githubusercontent.com/coachinghive/coaching-hive-assistant/main/share-brain.sh | bash
+hermes profile install https://github.com/livefitforme-LFFM/coaches-hive-assistant --alias -y
+curl -fsSL https://raw.githubusercontent.com/livefitforme-LFFM/coaches-hive-assistant/main/share-brain.sh | bash
 hermes -p assistant model
 hermes -p assistant chat
 ```
@@ -44,4 +44,4 @@ Updates never touch your memories, sessions, keys or skills you made yourself.
 
 ## License
 
-MIT. Made by Coaching Hive.
+MIT. Made by Coach Liam.
