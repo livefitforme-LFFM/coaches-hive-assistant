@@ -2,7 +2,7 @@
 name: daily-brief
 description: Use every morning, or when the coach asks what's on today. Builds a one-screen brief: calls, deadlines, emails that need the coach, and the 3 things that move revenue today.
 version: 1.0.0
-author: Coaching Hive
+author: Coach Liam
 license: MIT
 metadata:
   hermes:
